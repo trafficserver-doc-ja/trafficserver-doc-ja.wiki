@@ -1,4 +1,3 @@
-# How to update doc-ja branch
 apache/trafficserver リポジトリの変更に追従するために trafficserver-doc-ja/trafficserver リポジトリの doc-ja ブランチを更新する際の手順です。
 
 ## 1) master を最新の状態に更新
