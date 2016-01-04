@@ -13,4 +13,4 @@ Welcome to the trafficserver-doc-ja wiki!
 - https://github.com/trafficserver-doc-ja/trafficserver-doc-ja/files/77075/orphans.txt
 
 この一覧は @hnakamur さんに作成していただきました。Thanks a lot!
-この件について詳しくは #24, #27 を参照してください。
+この件について詳しくは [#24](https://github.com/trafficserver-doc-ja/trafficserver-doc-ja/issues/24), [#27](https://github.com/trafficserver-doc-ja/trafficserver-doc-ja/issues/27) を参照してください。
