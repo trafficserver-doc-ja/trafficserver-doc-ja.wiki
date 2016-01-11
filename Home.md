@@ -13,6 +13,8 @@ Oct 2015 に翻訳元である apache/trafficserver 側のドキュメントが�
 翻訳者、校正者は必要に応じてこの Obsolete Messages の一覧を参照してください。
 
 - https://github.com/trafficserver-doc-ja/trafficserver-doc-ja/files/77075/orphans.txt
+- https://github.com/trafficserver-doc-ja/trafficserver-doc-ja/files/86060/orphans-2016-01-12.txt
+    - 2016-01-12 更新版 [#27のコメント](https://github.com/trafficserver-doc-ja/trafficserver-doc-ja/issues/27#issuecomment-170617521)を参照してください
 
 この一覧は @hnakamur さんに作成していただきました。Thanks a lot!
 
