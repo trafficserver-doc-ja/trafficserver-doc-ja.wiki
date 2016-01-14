@@ -34,8 +34,8 @@ $ git commit -a -m 'Doc: Format po files'
 
 ## 7) PO ファイルを更新
 ```
-$ sphinx-build -b gettext .  locale/pot
-$ sphinx-intl update --language=ja
+$ sphinx-build -b gettext . _build/locale/pot
+$ sphinx-intl update -p _build/locale/pot/ -d locale -l ja
 ```
 
 ## 8) 更新後の PO ファイルを整形
